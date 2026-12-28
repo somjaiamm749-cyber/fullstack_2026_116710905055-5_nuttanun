@@ -1,0 +1,11 @@
+<h3>ประวัติการคำนวณ</h3>
+
+@if (history.length > 0) {
+  <ul>
+    @for (item of history; track item.id) {
+      <li>{{ item.num1 }} {{ item.operator }} {{ item.num2 }} = {{ item.result }}</li>
+    }
+  </ul>
+} @else {
+  <p>ยังไม่มีประวัติ</p>
+}

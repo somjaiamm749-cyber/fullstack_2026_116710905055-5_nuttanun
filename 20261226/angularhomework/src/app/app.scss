@@ -1,0 +1,11 @@
+main {
+  max-width: 480px;
+  margin: 32px auto;
+  padding: 0 16px;
+  font-family: system-ui, sans-serif;
+}
+.row { display: flex; flex-wrap: wrap; gap: 8px; }
+input, button { font: inherit; padding: 8px; }
+input { flex: 1; min-width: 90px; }
+.op { flex: 0 0 70px; min-width: 0; text-align: center; }
+.error { color: #c62828; }

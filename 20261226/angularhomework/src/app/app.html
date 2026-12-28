@@ -1,0 +1,19 @@
+<main>
+  <h2>เครื่องคิดเลข</h2>
+
+  <div class="row">
+    <input type="text" placeholder="ตัวแปรที่ 1" aria-label="ตัวแปรที่ 1"
+           [(ngModel)]="num1" (keyup.enter)="calculate()" />
+    <input type="text" class="op" placeholder="+ - * /" aria-label="Operator" maxlength="1"
+           [(ngModel)]="operator" (keyup.enter)="calculate()" />
+    <input type="text" placeholder="ตัวแปรที่ 2" aria-label="ตัวแปรที่ 2"
+           [(ngModel)]="num2" (keyup.enter)="calculate()" />
+    <button (click)="calculate()">คำนวณ</button>
+  </div>
+
+  @if (error) {
+    <p class="error">{{ error }}</p>
+  }
+
+  <app-history-list [history]="history" />
+</main>
